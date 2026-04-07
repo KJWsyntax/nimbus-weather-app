@@ -6,7 +6,7 @@ A dynamic, real-time weather application that displays live conditions for any c
 
 ## 🌤️ Live Demo
 
-> Coming soon 
+[Play Nimbus](https://KJWsyntax.github.io/nimbus-weather-app)
 
 ---
 
